@@ -31,7 +31,7 @@ with open(os.path.join(os.path.dirname(__file__), "requirements.txt"), "r") as f
 
 setuptools.setup(
     name="pvcobrademo",
-    version="3.0.2",
+    version="4.0.0",
     author="Picovoice",
     author_email="hello@picovoice.ai",
     description="Cobra voice activity detection (VAD) engine demos.",
@@ -55,6 +55,6 @@ setuptools.setup(
             'cobra_demo_mic=pvcobrademo.cobra_demo_mic:main',
         ],
     ),
-    python_requires='>=3.9',
+    python_requires='>=3.10',
     keywords="voice activity detection engine, VAD",
 )

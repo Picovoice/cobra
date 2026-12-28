@@ -1,2 +1,2 @@
-pvcobra==3.0.3
+pvcobra==4.0.0
 pvrecorder==1.2.4
