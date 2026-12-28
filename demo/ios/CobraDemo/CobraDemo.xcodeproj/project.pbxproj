@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 60;
+	objectVersion = 54;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -129,7 +129,7 @@
 			mainGroup = 02A1193C268D39A700A2AC99;
 			packageReferences = (
 				E14CDF4C2CE43A7600E6494C /* XCRemoteSwiftPackageReference "ios-voice-processor" */,
-				0794F12930E2E9C800EA8510 /* XCLocalSwiftPackageReference "../../../../cobra" */,
+				0794F13630E316FB00EA8510 /* XCRemoteSwiftPackageReference "cobra" */,
 			);
 			productRefGroup = 02A11946268D39A700A2AC99 /* Products */;
 			projectDirPath = "";
@@ -348,14 +348,15 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCLocalSwiftPackageReference section */
-		0794F12930E2E9C800EA8510 /* XCLocalSwiftPackageReference "../../../../cobra" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../../../../cobra;
-		};
-/* End XCLocalSwiftPackageReference section */
-
 /* Begin XCRemoteSwiftPackageReference section */
+		0794F13630E316FB00EA8510 /* XCRemoteSwiftPackageReference "cobra" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Picovoice/cobra";
+			requirement = {
+				kind = exactVersion;
+				version = 4.0.0;
+			};
+		};
 		5A62A17C2EECD6F000D483BE /* XCRemoteSwiftPackageReference "cobra" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Picovoice/cobra/";
