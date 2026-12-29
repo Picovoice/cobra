@@ -3,10 +3,11 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 60;
+	objectVersion = 55;
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0794F13430E316B200EA8510 /* Cobra in Frameworks */ = {isa = PBXBuildFile; productRef = 0794F13330E316B200EA8510 /* Cobra */; };
 		1E00644C27CEDF9B006FF6E9 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E00644B27CEDF9B006FF6E9 /* AppDelegate.swift */; };
 		1E00645027CEDF9B006FF6E9 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E00644F27CEDF9B006FF6E9 /* ViewController.swift */; };
 		1E00645327CEDF9B006FF6E9 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1E00645127CEDF9B006FF6E9 /* Main.storyboard */; };
@@ -64,6 +65,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0794F13430E316B200EA8510 /* Cobra in Frameworks */,
 				5AED01ED2EE2354400B36D1F /* Cobra in Frameworks */,
 				E1643D4C2CE6DA14009027E6 /* Cobra in Frameworks */,
 				E14CDF492CE4349C00E6494C /* Cobra in Frameworks */,
@@ -167,6 +169,9 @@
 			dependencies = (
 			);
 			name = CobraAppTest;
+			packageProductDependencies = (
+				0794F13330E316B200EA8510 /* Cobra */,
+			);
 			productName = CobraAppTest;
 			productReference = 1E00644827CEDF9B006FF6E9 /* CobraAppTest.app */;
 			productType = "com.apple.product-type.application";
@@ -240,7 +245,7 @@
 			);
 			mainGroup = 1E00643F27CEDF9B006FF6E9;
 			packageReferences = (
-				5AED01EB2EE2354400B36D1F /* XCLocalSwiftPackageReference "../../../../cobra" */,
+				0794F13230E316B200EA8510 /* XCRemoteSwiftPackageReference "cobra" */,
 			);
 			productRefGroup = 1E00644927CEDF9B006FF6E9 /* Products */;
 			projectDirPath = "";
@@ -467,9 +472,11 @@
 				DEVELOPMENT_TEAM = 65723695GD;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = CobraAppTest/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PorcupineDemoApp;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = armv7;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -495,9 +502,11 @@
 				DEVELOPMENT_TEAM = 65723695GD;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = CobraAppTest/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PorcupineDemoApp;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = armv7;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -646,10 +655,6 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		5AED01EB2EE2354400B36D1F /* XCLocalSwiftPackageReference "../../../../cobra" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../../../../cobra;
-		};
 		E14CDF442CE425EC00E6494C /* XCLocalSwiftPackageReference "../../../../cobra" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = ../../../../cobra;
@@ -657,6 +662,14 @@
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCRemoteSwiftPackageReference section */
+		0794F13230E316B200EA8510 /* XCRemoteSwiftPackageReference "cobra" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Picovoice/cobra";
+			requirement = {
+				kind = exactVersion;
+				version = 4.0.0;
+			};
+		};
 		E1643D4A2CE6DA14009027E6 /* XCRemoteSwiftPackageReference "cobra" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Picovoice/cobra";
@@ -668,6 +681,11 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		0794F13330E316B200EA8510 /* Cobra */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0794F13230E316B200EA8510 /* XCRemoteSwiftPackageReference "cobra" */;
+			productName = Cobra;
+		};
 		5AED01EC2EE2354400B36D1F /* Cobra */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = Cobra;

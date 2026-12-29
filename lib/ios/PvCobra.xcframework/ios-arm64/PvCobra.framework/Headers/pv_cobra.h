@@ -73,6 +73,16 @@ PV_API pv_status_t pv_cobra_init(const char *access_key, const char *device, pv_
 PV_API void pv_cobra_delete(pv_cobra_t *object);
 
 /**
+ * Resets the internal states of the Cobra object.  
+ * It should be called before detecting voice from a new stream of audio. 
+ *
+ * @param object Cobra object.
+ * @return Status code. Returns `PV_STATUS_INVALID_ARGUMENT`, `PV_STATUS_OUT_OF_MEMORY`,
+ * and `PV_STATUS_RUNTIME_ERROR` on failure.
+ */
+PV_API pv_status_t pv_cobra_reset(pv_cobra_t *object);
+
+/**
  * Processes a frame of the incoming audio stream and emits the probability of voice activity.
  *
  * @param object Cobra object.
