@@ -2,10 +2,10 @@
 # yarn lockfile v1
 
 
-"@picovoice/cobra-node@3.0.3":
-  version "3.0.3"
-  resolved "https://registry.yarnpkg.com/@picovoice/cobra-node/-/cobra-node-3.0.3.tgz#2ad030f6e249b5a0142019839ef189504ab5cb48"
-  integrity sha512-bXJcj9VWOW5V/TMVPh6frMPfN1yfHOYk2FWJILWTQwe4nc/SoO+Rok4TkfUvME87+gWWTfpQr8EUIRqC8m4l0g==
+"@picovoice/cobra-node@4.0.0":
+  version "4.0.0"
+  resolved "https://registry.yarnpkg.com/@picovoice/cobra-node/-/cobra-node-4.0.0.tgz#8ab5dc693d0bec9d139151eaecefaba1bb1352c5"
+  integrity sha512-07Prmr93vgS5WNEEmEnf7KbUTm9hjMb4oJwIrW6o4tqhDLBlywiF7rvJZwsyvcQlC1iV+w9q+MifCTCwqzzkyg==
 
 "@picovoice/pvrecorder-node@~1.2.6":
   version "1.2.6"

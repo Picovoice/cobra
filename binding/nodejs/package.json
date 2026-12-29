@@ -1,6 +1,6 @@
 {
   "name": "@picovoice/cobra-node",
-  "version": "3.0.3",
+  "version": "4.0.0",
   "description": "Picovoice Cobra Node.js binding",
   "main": "dist/index.js",
   "types": "dist/types/index.d.ts",
