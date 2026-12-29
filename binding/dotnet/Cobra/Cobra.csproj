@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 	<PropertyGroup>
 		<TargetFrameworks>net6.0;netstandard2.0</TargetFrameworks>
-		<Version>3.0.3</Version>
+		<Version>4.0.0</Version>
 		<Authors>Picovoice</Authors>
 		<Company />
 		<Product>Cobra Voice Activity Detection Engine</Product>
@@ -12,7 +12,7 @@
 		<RepositoryType>git</RepositoryType>
 		<PackageTags>ai, offline, private, voice activity detection, voice assistant, voice, vad</PackageTags>
 		<PackageReleaseNotes>See https://github.com/Picovoice/cobra/ </PackageReleaseNotes>
-		<Copyright>Picovoice 2025</Copyright>
+		<Copyright>Picovoice 2025-2026</Copyright>
 		<Description>Cobra is a highly accurate and lightweight voice activity detection (VAD) engine.
 		</Description>
 		<PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
